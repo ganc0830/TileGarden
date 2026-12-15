@@ -1,0 +1,9 @@
+<Canvas Width="40" Height="40">
+  <Border Width="40" Height="40" CornerRadius="10" Background="#FF1D1D1F"/>
+  <Path Stroke="White" StrokeThickness="5.2" StrokeStartLineCap="Round" StrokeEndLineCap="Round"
+        Data="M 28.36,10.04 A 13.0 13.0 0 1 0 28.36,29.96"/>
+  <Border Canvas.Left="20.0" Canvas.Top="17.40" Width="15.60" Height="5.2"
+          Background="#FF0071E3"/>
+  <Border Canvas.Left="27.80" Canvas.Top="17.40" Width="5.2"
+          Height="13.26" Background="#FF0071E3"/>
+</Canvas>

@@ -1,0 +1,10 @@
+**/bin/
+**/obj/
+publish/
+*.pfx
+*.p12
+*.user
+*.key
+*.suo
+profile*.json*
+self-tests.txt
